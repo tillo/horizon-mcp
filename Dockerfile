@@ -42,7 +42,7 @@ ARG MCP_PACKAGE=@evertrust/horizon-mcp
 # 2026-07-28 and refuses supergateway's initialize (infra-ik4p.27); smoke.mjs below
 # fails the build if a version cannot serve a 2025-11-25 client.
 # renovate: datasource=npm depName=@evertrust/horizon-mcp
-ARG MCP_VERSION=2.1.2
+ARG MCP_VERSION=2.2.0
 # Installed as a local project, not `npm install -g`: both packages pin some of their
 # own dependencies exactly (MCP SDK, undici, ...), so a fix inside the same major
 # never arrived, and npm applies `overrides` only to a project. float-pins.js turns
